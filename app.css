@@ -1,0 +1,16 @@
+.tooltip
+{
+  position: absolute;
+  background-color: black;
+  color: white;
+  font-family: tahoma;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.states {
+  fill: none;
+  stroke: #fff;
+  stroke-linejoin: round;
+}
